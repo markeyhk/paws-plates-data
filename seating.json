@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11316,6 +11316,17 @@
       "name_zh": "荷里活冰室",
       "district": "Sha Tin",
       "address": "SHOP NO. 110B, 1/F, WE GO MALL, 16 PO TAI STREET, MA ON SHAN, NEW TERRITORIES",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2252808698": {
+      "name_en": "TOP LIFE CAFE",
+      "name_zh": "TOP LIFE CAFE",
+      "district": "Kowloon City",
+      "address": "PORTION A OF 1/F, THE ZUTTEN, NO. 50 MA TAU KOK ROAD, TO KWA WAN, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,

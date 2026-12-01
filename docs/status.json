@@ -1,29 +1,29 @@
 {
-  "state": "up_to_date",
-  "message": "FEHD re-dated to November 30; no restaurants changed.",
-  "last_checked_hkt": "2026-11-30 23:38",
-  "fehd_date": "November 30",
-  "total": 995,
+  "state": "updated",
+  "message": "",
+  "last_checked_hkt": "2026-12-02 06:45",
+  "fehd_date": "December 1",
+  "total": 996,
   "last_change": {
-    "date": "2026-11-26",
-    "fehd_date": "November 26",
+    "date": "2026-12-02",
+    "fehd_date": "December 1",
     "added": [
       {
-        "licence": "2298000784",
-        "en": "JASPAS BAR & GRILL",
-        "tc": "JASPAS BAR & GRILL",
-        "district": "Sai Kung"
-      },
-      {
-        "licence": "2297810814",
-        "en": "荷里活冰室",
-        "tc": "荷里活冰室",
-        "district": "Sha Tin"
+        "licence": "2252808698",
+        "en": "TOP LIFE CAFE",
+        "tc": "TOP LIFE CAFE",
+        "district": "Kowloon City"
       }
     ],
     "removed": []
   },
   "history": [
+    {
+      "checked": "2026-12-02 06:45",
+      "fehd_date": "December 1",
+      "added": 1,
+      "removed": 0
+    },
     {
       "checked": "2026-11-26 21:58",
       "fehd_date": "November 26",
@@ -137,12 +137,6 @@
       "fehd_date": "October 16",
       "added": 0,
       "removed": 1
-    },
-    {
-      "checked": "2026-10-15 17:12",
-      "fehd_date": "October 15",
-      "added": 1,
-      "removed": 0
     }
   ]
 }
