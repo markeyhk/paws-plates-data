@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -6505,17 +6505,6 @@
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
-    "2292809347": {
-      "name_en": "Cafe de Coral",
-      "name_zh": "大家樂",
-      "district": "Tsuen Wan",
-      "address": "SHOP NOS. 1 AND 7B ON THE GROUND FLOOR OF THE COMMERCIAL ACCOMMODATION OF INDIHOME, NO. 138 YEUNG UK ROAD, TSUEN WAN, NEW TERRITORIES",
-      "seating": null,
-      "telephone": "+852 2413 4201",
-      "website": "https://www.cafedecoralfastfood.com/shops.php?lang=b5&district=45",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
     "3192801110": {
       "name_en": "Co Co Duck",
       "name_zh": "Co Co Duck",
@@ -11328,6 +11317,17 @@
       "name_zh": "TOP LIFE CAFE",
       "district": "Kowloon City",
       "address": "PORTION A OF 1/F, THE ZUTTEN, NO. 50 MA TAU KOK ROAD, TO KWA WAN, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2261821598": {
+      "name_en": "ART OF CANTON",
+      "name_zh": "粵藝館",
+      "district": "Yau Tsim",
+      "address": "SHOP OT 310, LEVEL 3, OCEAN TERMINAL, HARBOUR CITY, TSIM SHA TSUI, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,
