@@ -1,30 +1,41 @@
 {
   "state": "updated",
   "message": "",
-  "last_checked_hkt": "2026-12-04 13:18",
-  "fehd_date": "December 3",
-  "total": 996,
+  "last_checked_hkt": "2026-12-07 23:35",
+  "fehd_date": "December 7",
+  "total": 993,
   "last_change": {
-    "date": "2026-12-04",
-    "fehd_date": "December 3",
-    "added": [
-      {
-        "licence": "2261821598",
-        "en": "ART OF CANTON",
-        "tc": "粵藝館",
-        "district": "Yau Tsim"
-      }
-    ],
+    "date": "2026-12-07",
+    "fehd_date": "December 7",
+    "added": [],
     "removed": [
       {
-        "licence": "2292809347",
-        "en": "Cafe de Coral",
-        "tc": "大家樂",
+        "licence": "2252810570",
+        "en": "MILK CAFE",
+        "tc": "牛奶冰室",
+        "seating": ""
+      },
+      {
+        "licence": "2297810629",
+        "en": "MILK CAFE",
+        "tc": "牛奶冰室",
+        "seating": ""
+      },
+      {
+        "licence": "3152802148",
+        "en": "Steakhouse",
+        "tc": "牛扒屋",
         "seating": ""
       }
     ]
   },
   "history": [
+    {
+      "checked": "2026-12-07 23:35",
+      "fehd_date": "December 7",
+      "added": 0,
+      "removed": 3
+    },
     {
       "checked": "2026-12-04 13:18",
       "fehd_date": "December 3",
@@ -136,12 +147,6 @@
     {
       "checked": "2026-10-26 18:13",
       "fehd_date": "October 26",
-      "added": 1,
-      "removed": 0
-    },
-    {
-      "checked": "2026-10-23 17:23",
-      "fehd_date": "October 23",
       "added": 1,
       "removed": 0
     }

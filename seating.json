@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -2644,17 +2644,6 @@
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
-    "2252810570": {
-      "name_en": "MILK CAFE",
-      "name_zh": "牛奶冰室",
-      "district": "Kowloon City",
-      "address": "G/F, NO. 56 MA TAU WAI ROAD, HUNG HOM, KOWLOON",
-      "seating": null,
-      "telephone": "+852 2756 9288",
-      "website": null,
-      "mapkit": "YES - telephone only",
-      "contact_source": "MapKit"
-    },
     "2252810206": {
       "name_en": "Ming Garden Restaurant",
       "name_zh": "名苑酒家",
@@ -2773,17 +2762,6 @@
       "seating": null,
       "telephone": "+852 2723 7882",
       "website": "https://www.starbucks.com.hk",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
-    "3152802148": {
-      "name_en": "Steakhouse",
-      "name_zh": "牛扒屋",
-      "district": "Kowloon City",
-      "address": "G/F, 29 CHEUNG NING STREET, TO KWA WAN, KOWLOON",
-      "seating": null,
-      "telephone": "+852 6288 9621",
-      "website": "https://www.facebook.com/61568430059599",
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
@@ -5039,17 +5017,6 @@
       "seating": null,
       "telephone": "+852 2488 7038",
       "website": "https://www.instagram.com/meetatmetroasia/",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
-    "2297810629": {
-      "name_en": "MILK CAFE",
-      "name_zh": "牛奶冰室",
-      "district": "Sha Tin",
-      "address": "SHOP NO. A311, LEVEL 3, NEW TOWN PLAZA PHASE 3, NO. 2-8 SHA TIN CENTRE STREET, SHA TIN, NEW TERRITORIES",
-      "seating": null,
-      "telephone": "+852 3563 5395",
-      "website": "https://www.tasteofasia.com.hk/brand/milk-cafe",
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
