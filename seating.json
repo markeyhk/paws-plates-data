@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -4866,17 +4866,6 @@
       "mapkit": "YES - telephone only",
       "contact_source": "MapKit"
     },
-    "2297805809": {
-      "name_en": "CYPRIUM",
-      "name_zh": "CYPRIUM",
-      "district": "Sha Tin",
-      "address": "SHOP 133,135, 1/F, KINGS WING PLAZA 1, NO. 3 ON KWAN STREET, SHEK MUN, SHA TIN, NEW TERRITORIES",
-      "seating": null,
-      "telephone": "+852 3705 2715",
-      "website": "https://www.facebook.com/cyprium.cafe/",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
     "2297809290": {
       "name_en": "Cafe 100%",
       "name_zh": "百份百餐廳",
@@ -6690,17 +6679,6 @@
       "telephone": "+852 2633 5099",
       "website": "https://www.instagram.com/mlydimsum?igsh=MW1qdzNwM252MWQ2Yw==",
       "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
-    "2292808690": {
-      "name_en": "Medium Rare Steak",
-      "name_zh": "岩盤牛扒",
-      "district": "Tsuen Wan",
-      "address": "SHOP NO. 102 ON THE FIRST FLOOR, GRAND CITY PLAZA, NOS. 1-17 SAI LAU KOK ROAD, TSUEN WAN, NEW TERRITORIES",
-      "seating": null,
-      "telephone": "+852 2328 8305",
-      "website": null,
-      "mapkit": "YES - telephone only",
       "contact_source": "MapKit"
     },
     "2292807679": {
@@ -11295,6 +11273,17 @@
       "name_zh": "粵藝館",
       "district": "Yau Tsim",
       "address": "SHOP OT 310, LEVEL 3, OCEAN TERMINAL, HARBOUR CITY, TSIM SHA TSUI, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2263809877": {
+      "name_en": "Beans Bakery Cafe",
+      "name_zh": "Beans Bakery Cafe",
+      "district": "Sham Shui Po",
+      "address": "SHOP G-19, G/F, V WALK, 28 SHAM MONG ROAD, SHAM SHUI PO, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,

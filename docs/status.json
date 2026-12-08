@@ -1,35 +1,42 @@
 {
   "state": "updated",
   "message": "",
-  "last_checked_hkt": "2026-12-07 23:35",
-  "fehd_date": "December 7",
-  "total": 993,
+  "last_checked_hkt": "2026-12-08 23:37",
+  "fehd_date": "December 8",
+  "total": 992,
   "last_change": {
-    "date": "2026-12-07",
-    "fehd_date": "December 7",
-    "added": [],
+    "date": "2026-12-08",
+    "fehd_date": "December 8",
+    "added": [
+      {
+        "licence": "2263809877",
+        "en": "Beans Bakery Cafe",
+        "tc": "Beans Bakery Cafe",
+        "district": "Sham Shui Po"
+      }
+    ],
     "removed": [
       {
-        "licence": "2252810570",
-        "en": "MILK CAFE",
-        "tc": "牛奶冰室",
+        "licence": "2292808690",
+        "en": "Medium Rare Steak",
+        "tc": "岩盤牛扒",
         "seating": ""
       },
       {
-        "licence": "2297810629",
-        "en": "MILK CAFE",
-        "tc": "牛奶冰室",
-        "seating": ""
-      },
-      {
-        "licence": "3152802148",
-        "en": "Steakhouse",
-        "tc": "牛扒屋",
+        "licence": "2297805809",
+        "en": "CYPRIUM",
+        "tc": "CYPRIUM",
         "seating": ""
       }
     ]
   },
   "history": [
+    {
+      "checked": "2026-12-08 23:37",
+      "fehd_date": "December 8",
+      "added": 1,
+      "removed": 2
+    },
     {
       "checked": "2026-12-07 23:35",
       "fehd_date": "December 7",
@@ -143,12 +150,6 @@
       "fehd_date": "October 28",
       "added": 0,
       "removed": 1
-    },
-    {
-      "checked": "2026-10-26 18:13",
-      "fehd_date": "October 26",
-      "added": 1,
-      "removed": 0
     }
   ]
 }
