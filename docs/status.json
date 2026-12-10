@@ -1,36 +1,29 @@
 {
-  "state": "up_to_date",
-  "message": "FEHD re-dated to December 9; no restaurants changed.",
-  "last_checked_hkt": "2026-12-10 01:59",
-  "fehd_date": "December 9",
-  "total": 992,
+  "state": "updated",
+  "message": "",
+  "last_checked_hkt": "2026-12-11 03:48",
+  "fehd_date": "December 10",
+  "total": 993,
   "last_change": {
-    "date": "2026-12-08",
-    "fehd_date": "December 8",
+    "date": "2026-12-11",
+    "fehd_date": "December 10",
     "added": [
       {
-        "licence": "2263809877",
-        "en": "Beans Bakery Cafe",
-        "tc": "Beans Bakery Cafe",
-        "district": "Sham Shui Po"
+        "licence": "2215801526",
+        "en": "The Coffee Academics",
+        "tc": "The Coffee Academics",
+        "district": "Southern"
       }
     ],
-    "removed": [
-      {
-        "licence": "2292808690",
-        "en": "Medium Rare Steak",
-        "tc": "岩盤牛扒",
-        "seating": ""
-      },
-      {
-        "licence": "2297805809",
-        "en": "CYPRIUM",
-        "tc": "CYPRIUM",
-        "seating": ""
-      }
-    ]
+    "removed": []
   },
   "history": [
+    {
+      "checked": "2026-12-11 03:48",
+      "fehd_date": "December 10",
+      "added": 1,
+      "removed": 0
+    },
     {
       "checked": "2026-12-08 23:37",
       "fehd_date": "December 8",
@@ -144,12 +137,6 @@
       "fehd_date": "October 29",
       "added": 0,
       "removed": 3
-    },
-    {
-      "checked": "2026-10-28 18:38",
-      "fehd_date": "October 28",
-      "added": 0,
-      "removed": 1
     }
   ]
 }

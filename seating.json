@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11284,6 +11284,17 @@
       "name_zh": "Beans Bakery Cafe",
       "district": "Sham Shui Po",
       "address": "SHOP G-19, G/F, V WALK, 28 SHAM MONG ROAD, SHAM SHUI PO, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2215801526": {
+      "name_en": "The Coffee Academics",
+      "name_zh": "The Coffee Academics",
+      "district": "Southern",
+      "address": "SHOP 108, LEVEL 1, THE PULSE, 26-30 BEACH ROAD, REPULSE BAY, SOUTHERN, HONG KONG",
       "seating": null,
       "telephone": null,
       "website": null,
