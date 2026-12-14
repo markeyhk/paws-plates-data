@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11295,6 +11295,39 @@
       "name_zh": "The Coffee Academics",
       "district": "Southern",
       "address": "SHOP 108, LEVEL 1, THE PULSE, 26-30 BEACH ROAD, REPULSE BAY, SOUTHERN, HONG KONG",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2262809719": {
+      "name_en": "KOUDA Japanese Restaurant",
+      "name_zh": "香田日式料理",
+      "district": "Mong Kok",
+      "address": "L1 (PORTION), ROYAL PLAZA HOTEL, 193 PRINCE EDWARD ROAD WEST, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2263809187": {
+      "name_en": "Terrace In Seaside (7)",
+      "name_zh": "Terrace In Seaside (7)",
+      "district": "Sham Shui Po",
+      "address": "UNIT LG2-26, LEVEL LG2, FESTIVAL WALK, 80 TAT CHEE AVENUE, KOWLOON TONG, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2261821039": {
+      "name_en": "Terrace In Seaside",
+      "name_zh": "Terrace In Seaside",
+      "district": "Yau Tsim",
+      "address": "SHOP OT233, LEVEL 2, OCEAN TERMINAL, HARBOUR CITY, TSIM SHA TSUI, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,
