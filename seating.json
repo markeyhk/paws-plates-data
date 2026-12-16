@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11328,6 +11328,17 @@
       "name_zh": "Terrace In Seaside",
       "district": "Yau Tsim",
       "address": "SHOP OT233, LEVEL 2, OCEAN TERMINAL, HARBOUR CITY, TSIM SHA TSUI, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2262816003": {
+      "name_en": "Katachi",
+      "name_zh": "形",
+      "district": "Mong Kok",
+      "address": "SHOP B, 3/F, FAR EAST BANK MONGKOK BUILDING, 11 NELSON STREET, MONG KOK, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,

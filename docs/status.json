@@ -1,35 +1,29 @@
 {
   "state": "updated",
   "message": "",
-  "last_checked_hkt": "2026-12-15 05:02",
-  "fehd_date": "December 14",
-  "total": 996,
+  "last_checked_hkt": "2026-12-16 08:28",
+  "fehd_date": "December 15",
+  "total": 997,
   "last_change": {
-    "date": "2026-12-15",
-    "fehd_date": "December 14",
+    "date": "2026-12-16",
+    "fehd_date": "December 15",
     "added": [
       {
-        "licence": "2262809719",
-        "en": "KOUDA Japanese Restaurant",
-        "tc": "香田日式料理",
+        "licence": "2262816003",
+        "en": "Katachi",
+        "tc": "形",
         "district": "Mong Kok"
-      },
-      {
-        "licence": "2263809187",
-        "en": "Terrace In Seaside (7)",
-        "tc": "Terrace In Seaside (7)",
-        "district": "Sham Shui Po"
-      },
-      {
-        "licence": "2261821039",
-        "en": "Terrace In Seaside",
-        "tc": "Terrace In Seaside",
-        "district": "Yau Tsim"
       }
     ],
     "removed": []
   },
   "history": [
+    {
+      "checked": "2026-12-16 08:28",
+      "fehd_date": "December 15",
+      "added": 1,
+      "removed": 0
+    },
     {
       "checked": "2026-12-15 05:02",
       "fehd_date": "December 14",
@@ -143,12 +137,6 @@
       "fehd_date": "November 3",
       "added": 1,
       "removed": 0
-    },
-    {
-      "checked": "2026-10-30 18:54",
-      "fehd_date": "October 30",
-      "added": 0,
-      "removed": 2
     }
   ]
 }
