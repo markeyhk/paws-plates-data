@@ -1,23 +1,47 @@
 {
-  "state": "up_to_date",
-  "message": "FEHD re-dated to December 18; no restaurants changed.",
-  "last_checked_hkt": "2026-12-18 18:37",
-  "fehd_date": "December 18",
-  "total": 997,
+  "state": "updated",
+  "message": "",
+  "last_checked_hkt": "2026-12-21 19:56",
+  "fehd_date": "December 21",
+  "total": 993,
   "last_change": {
-    "date": "2026-12-16",
-    "fehd_date": "December 15",
-    "added": [
+    "date": "2026-12-21",
+    "fehd_date": "December 21",
+    "added": [],
+    "removed": [
       {
-        "licence": "2262816003",
-        "en": "Katachi",
-        "tc": "形",
-        "district": "Mong Kok"
+        "licence": "2217800235",
+        "en": "McDonald's Restaurant",
+        "tc": "麥當勞餐廳",
+        "seating": ""
+      },
+      {
+        "licence": "2293001126",
+        "en": "McDonald's",
+        "tc": "McDonald's",
+        "seating": "indoor"
+      },
+      {
+        "licence": "2297809290",
+        "en": "Cafe 100%",
+        "tc": "百份百餐廳",
+        "seating": "indoor"
+      },
+      {
+        "licence": "2298001176",
+        "en": "McDonald's",
+        "tc": "McDonald's",
+        "seating": ""
       }
-    ],
-    "removed": []
+    ]
   },
   "history": [
+    {
+      "checked": "2026-12-21 19:56",
+      "fehd_date": "December 21",
+      "added": 0,
+      "removed": 4
+    },
     {
       "checked": "2026-12-16 08:28",
       "fehd_date": "December 15",
@@ -130,12 +154,6 @@
       "checked": "2026-11-04 20:14",
       "fehd_date": "November 4",
       "added": 3,
-      "removed": 0
-    },
-    {
-      "checked": "2026-11-03 19:59",
-      "fehd_date": "November 3",
-      "added": 1,
       "removed": 0
     }
   ]

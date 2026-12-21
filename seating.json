@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -174,7 +174,6 @@
     "2297810197": "indoor",
     "2297001115": "indoor",
     "2297808880": "indoor",
-    "2297809290": "indoor",
     "2297810355": "indoor",
     "2297808686": "indoor",
     "3197802215": "indoor",
@@ -261,7 +260,6 @@
     "3193802192": "indoor",
     "2293806479": "indoor",
     "3193802208": "indoor",
-    "2293001126": "indoor",
     "2293807074": "indoor",
     "3193802314": "indoor",
     "3193802253": "indoor",
@@ -1992,17 +1990,6 @@
       "seating": null,
       "telephone": "+852 3969 2888",
       "website": "https://www.marriott.com/hotels/hotel-information/restaurant/hkgap-hong-kong-skycity-marriott-hotel/",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
-    "2217800235": {
-      "name_en": "McDonald's Restaurant",
-      "name_zh": "麥當勞餐廳",
-      "district": "Islands",
-      "address": "SHOP NO. G02, G/F., BLOCK A, D.B.  PLAZA, DISCOVERY BAY, LANTAU ISLAND, HONG KONG",
-      "seating": null,
-      "telephone": "+852 2987 1033",
-      "website": "https://mcdonalds.com.hk",
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
@@ -4404,17 +4391,6 @@
       "mapkit": "YES - telephone only",
       "contact_source": "MapKit"
     },
-    "2298001176": {
-      "name_en": "McDonald's",
-      "name_zh": "McDonald's",
-      "district": "Sai Kung",
-      "address": "SHOPS NOS. 1, 2 & 3, G/F., SAI KUNG GARDEN, DD 215, LOT 1007, AND THE OUTSIDE SEATING ACCOMMODATION AT SHOPFRONT, SAI KUNG, NEW TERRITORIES",
-      "seating": null,
-      "telephone": "+852 2792 5585",
-      "website": "https://mcdonalds.com.hk",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
     "2298807237": {
       "name_en": "Modern Shanghai Imperial",
       "name_zh": "御 · 家上海",
@@ -4863,17 +4839,6 @@
       "seating": null,
       "telephone": "+852 6511 8708",
       "website": "http://cozycoffeeclub.com",
-      "mapkit": "YES - telephone only",
-      "contact_source": "MapKit"
-    },
-    "2297809290": {
-      "name_en": "Cafe 100%",
-      "name_zh": "百份百餐廳",
-      "district": "Sha Tin",
-      "address": "SHOP NO. 205, 2/F, SHUI CHUEN O PLAZA, SHUI CHUEN O ESTATE, SHA TIN, NEW TERRITORIES",
-      "seating": "indoor",
-      "telephone": "+852 2435 2190",
-      "website": "https://www.tasteofasia.com.hk/brand/cafe-100",
       "mapkit": "YES - telephone only",
       "contact_source": "MapKit"
     },
@@ -7119,17 +7084,6 @@
       "telephone": "+852 2363 4908",
       "website": null,
       "mapkit": "YES - telephone only",
-      "contact_source": "MapKit"
-    },
-    "2293001126": {
-      "name_en": "McDonald's",
-      "name_zh": "McDonald's",
-      "district": "Tuen Mun",
-      "address": "SHOP R6 + F9, OUTSIDE SEATING AREA AT SIDE, CASTLE PEAK BAY, MARINA MAGIC SHOPPING MALL, HONG KONG GOLD COAST, CASTLE PEAK ROAD, TUEN MUN, NEW TERRITORIES",
-      "seating": "indoor",
-      "telephone": "+852 2441 6822",
-      "website": "https://mcdonalds.com.hk",
-      "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
     "3193800910": {
