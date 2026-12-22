@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11293,6 +11293,17 @@
       "name_zh": "形",
       "district": "Mong Kok",
       "address": "SHOP B, 3/F, FAR EAST BANK MONGKOK BUILDING, 11 NELSON STREET, MONG KOK, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "3118809699": {
+      "name_en": "AH JENG’S COFFEE CLUB",
+      "name_zh": "咖啡呀唔該",
+      "district": "Central/Western",
+      "address": "SHOP B, GROUND FLOOR, TUNG CHEUNG BUILDING, 1 SECOND STREET, HONG KONG",
       "seating": null,
       "telephone": null,
       "website": null,
