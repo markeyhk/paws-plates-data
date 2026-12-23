@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -8986,17 +8986,6 @@
       "seating": "indoor",
       "telephone": "+852 2155 4855",
       "website": "https://www.facebook.com/KILOSteakhousehk/",
-      "mapkit": "YES - both",
-      "contact_source": "MapKit"
-    },
-    "2261220953": {
-      "name_en": "LA VACHE!",
-      "name_zh": "LA VACHE!",
-      "district": "Yau Tsim",
-      "address": "SHOP B, G/F, HART HOUSE, 12-14 HART AVENUE, TSIM SHA TSUI, KOWLOON",
-      "seating": null,
-      "telephone": "+852 2666 6818",
-      "website": "http://lavache.com.hk",
       "mapkit": "YES - both",
       "contact_source": "MapKit"
     },
