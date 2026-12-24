@@ -1,23 +1,35 @@
 {
   "state": "updated",
   "message": "",
-  "last_checked_hkt": "2026-12-23 19:35",
-  "fehd_date": "December 23",
-  "total": 993,
+  "last_checked_hkt": "2026-12-24 19:38",
+  "fehd_date": "December 24",
+  "total": 995,
   "last_change": {
-    "date": "2026-12-23",
-    "fehd_date": "December 23",
-    "added": [],
-    "removed": [
+    "date": "2026-12-24",
+    "fehd_date": "December 24",
+    "added": [
       {
-        "licence": "2261220953",
-        "en": "LA VACHE!",
-        "tc": "LA VACHE!",
-        "seating": ""
+        "licence": "3152802519",
+        "en": "BLACK SUGAR",
+        "tc": "BLACK SUGAR",
+        "district": "Kowloon City"
+      },
+      {
+        "licence": "2261818701",
+        "en": "Ruby Tuesday",
+        "tc": "Ruby Tuesday",
+        "district": "Yau Tsim"
       }
-    ]
+    ],
+    "removed": []
   },
   "history": [
+    {
+      "checked": "2026-12-24 19:38",
+      "fehd_date": "December 24",
+      "added": 2,
+      "removed": 0
+    },
     {
       "checked": "2026-12-23 19:35",
       "fehd_date": "December 23",
@@ -131,12 +143,6 @@
       "fehd_date": "November 11",
       "added": 1,
       "removed": 3
-    },
-    {
-      "checked": "2026-11-10 20:43",
-      "fehd_date": "November 10",
-      "added": 0,
-      "removed": 1
     }
   ]
 }

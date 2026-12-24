@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "arrangements": {
     "2218818820": "indoor",
     "3118805563": "indoor",
@@ -11293,6 +11293,28 @@
       "name_zh": "咖啡呀唔該",
       "district": "Central/Western",
       "address": "SHOP B, GROUND FLOOR, TUNG CHEUNG BUILDING, 1 SECOND STREET, HONG KONG",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "3152802519": {
+      "name_en": "BLACK SUGAR",
+      "name_zh": "BLACK SUGAR",
+      "district": "Kowloon City",
+      "address": "GROUND FLOOR, NO. 8 PEACE AVENUE, KOWLOON",
+      "seating": null,
+      "telephone": null,
+      "website": null,
+      "mapkit": null,
+      "contact_source": null
+    },
+    "2261818701": {
+      "name_en": "Ruby Tuesday",
+      "name_zh": "Ruby Tuesday",
+      "district": "Yau Tsim",
+      "address": "SHOP NO. 313, LEVEL 3, K11 ART MALL, 18 HANOI ROAD, TSIM SHA TSUI, KOWLOON",
       "seating": null,
       "telephone": null,
       "website": null,
